@@ -14,7 +14,7 @@ SkillForge is a full-stack project with a React frontend and Node.js backend. It
 
 ## Cleanup note
 
-All helper Python files (`*.py`) have been removed from this repository.
+This repository was cleaned to remove helper Python scripts (`*.py`) that were not part of the core Node/React project.
 
 ## Getting started
 
@@ -28,13 +28,18 @@ All helper Python files (`*.py`) have been removed from this repository.
    cd ../client
    npm install
    ```
-3. Run server and client separately.
+3. Run the server and client separately.
 
-## Git
+## Version control
 
-This repository is initialized in the `skillforge` folder.
+This project has been initialized as a git repository in the `skillforge` folder.
 
-## Notes
+## Recommended git workflow
 
-- `node_modules/` folders are ignored.
-- Keep the repository focused on the Node/React project.
+- `git add .`
+- `git commit -m "Initialize SkillForge project and clean helper scripts"`
+- Add a remote and push:
+  ```bash
+  git remote add origin <your-git-remote-url>
+  git push -u origin main
+  ```

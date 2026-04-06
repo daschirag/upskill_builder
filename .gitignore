@@ -1,12 +1,8 @@
 # Node dependencies
-client/node_modules/
-server/node_modules/
+node_modules/
 
-# Build output
+# React build output
 client/build/
-
-# Environment files
-server/.env
 
 # Logs
 npm-debug.log*
