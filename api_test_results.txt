@@ -1,0 +1,420 @@
+=== SIGNUP ===
+STATUS: 201
+BODY: {
+  "success": true,
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMzOTk0ODI2YjUzZmRlZTViZjQ0OCIsImlhdCI6MTc3NTQ1MDUxNiwiZXhwIjoxNzc2MDU1MzE2fQ.9D6iaJJCFcj1igx5WqUudFiqkyYRj-Bcts7GlllYOU0",
+  "user": {
+    "id": "69d33994826b53fdee5bf448",
+    "username": "testuser1775450515",
+    "email": "testuser1775450515@example.com",
+    "bio": "",
+    "skills": [],
+    "badges": [],
+    "totalScore": 0,
+    "assessmentsTaken": 0,
+    "isPublic": true
+  }
+}
+=== AUTH_ME_AFTER_SIGNUP ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "user": {
+    "_id": "69d33994826b53fdee5bf448",
+    "username": "testuser1775450515",
+    "email": "testuser1775450515@example.com",
+    "bio": "",
+    "avatar": "",
+    "badges": [],
+    "totalScore": 0,
+    "assessmentsTaken": 0,
+    "isPublic": true,
+    "skills": [],
+    "createdAt": "2026-04-06T04:41:56.001Z",
+    "updatedAt": "2026-04-06T04:41:56.001Z",
+    "__v": 0
+  }
+}
+=== PROFILE_GET ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "user": {
+    "_id": "69d33994826b53fdee5bf448",
+    "username": "testuser1775450515",
+    "email": "testuser1775450515@example.com",
+    "bio": "",
+    "avatar": "",
+    "badges": [],
+    "totalScore": 0,
+    "assessmentsTaken": 0,
+    "isPublic": true,
+    "skills": [],
+    "createdAt": "2026-04-06T04:41:56.001Z",
+    "updatedAt": "2026-04-06T04:41:56.001Z",
+    "__v": 0
+  },
+  "projects": [],
+  "assessments": []
+}
+=== PROFILE_UPDATE ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "user": {
+    "_id": "69d33994826b53fdee5bf448",
+    "username": "testuser1775450515",
+    "email": "testuser1775450515@example.com",
+    "bio": "Automated test user",
+    "avatar": "https://example.com/avatar.png",
+    "badges": [],
+    "totalScore": 0,
+    "assessmentsTaken": 0,
+    "isPublic": true,
+    "skills": [
+      {
+        "name": "JavaScript",
+        "level": 80,
+        "_id": "69d33994826b53fdee5bf449"
+      }
+    ],
+    "createdAt": "2026-04-06T04:41:56.001Z",
+    "updatedAt": "2026-04-06T04:41:56.109Z",
+    "__v": 0
+  }
+}
+=== CREATE_PROJECT ===
+STATUS: 201
+BODY: {
+  "success": true,
+  "project": {
+    "user": "69d33994826b53fdee5bf448",
+    "title": "Test API Project",
+    "description": "A project created by automated API test",
+    "techStack": [
+      "Node.js",
+      "React"
+    ],
+    "githubUrl": "https://github.com/test/repo",
+    "liveUrl": "https://example.com",
+    "thumbnail": "https://example.com/image.png",
+    "likes": 0,
+    "_id": "69d33994826b53fdee5bf44c",
+    "createdAt": "2026-04-06T04:41:56.113Z",
+    "updatedAt": "2026-04-06T04:41:56.113Z",
+    "__v": 0
+  }
+}
+=== GET_PROJECTS ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "count": 1,
+  "projects": [
+    {
+      "_id": "69d33994826b53fdee5bf44c",
+      "user": "69d33994826b53fdee5bf448",
+      "title": "Test API Project",
+      "description": "A project created by automated API test",
+      "techStack": [
+        "Node.js",
+        "React"
+      ],
+      "githubUrl": "https://github.com/test/repo",
+      "liveUrl": "https://example.com",
+      "thumbnail": "https://example.com/image.png",
+      "likes": 0,
+      "createdAt": "2026-04-06T04:41:56.113Z",
+      "updatedAt": "2026-04-06T04:41:56.113Z",
+      "__v": 0
+    }
+  ]
+}
+=== UPDATE_PROJECT ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "project": {
+    "_id": "69d33994826b53fdee5bf44c",
+    "user": "69d33994826b53fdee5bf448",
+    "title": "Updated API Test Project",
+    "description": "A project created by automated API test",
+    "techStack": [
+      "Node.js",
+      "React"
+    ],
+    "githubUrl": "https://github.com/test/repo",
+    "liveUrl": "https://example.com",
+    "thumbnail": "https://example.com/image.png",
+    "likes": 0,
+    "createdAt": "2026-04-06T04:41:56.113Z",
+    "updatedAt": "2026-04-06T04:41:56.140Z",
+    "__v": 0
+  }
+}
+=== DELETE_PROJECT ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "message": "Project deleted"
+}
+=== ASSESSMENT_QUESTIONS ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "questions": [
+    {
+      "id": "js1",
+      "question": "Which keyword declares a block-scoped variable in JavaScript?",
+      "options": [
+        "var",
+        "let",
+        "define",
+        "static"
+      ]
+    },
+    {
+      "id": "js2",
+      "question": "What does the \"===\" operator check?",
+      "options": [
+        "Value only",
+        "Type only",
+        "Value and type",
+        "Reference equality"
+      ]
+    },
+    {
+      "id": "js3",
+      "question": "Which method removes the last element of an array?",
+      "options": [
+        "shift()",
+        "pop()",
+        "splice()",
+        "slice()"
+      ]
+    },
+    {
+      "id": "js4",
+      "question": "What is a closure in JavaScript?",
+      "options": [
+        "A loop that closes after execution",
+        "A function with access to its outer scope variables",
+        "A method to close a file",
+        "An error handling mechanism"
+      ]
+    },
+    {
+      "id": "js5",
+      "question": "What does async/await do in JavaScript?",
+      "options": [
+        "Runs code in parallel threads",
+        "Handles synchronous code only",
+        "Makes asynchronous code look synchronous",
+        "Blocks the event loop"
+      ]
+    }
+  ]
+}
+=== SUBMIT_ASSESSMENT ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "score": 100,
+  "correctAnswers": 5,
+  "totalQuestions": 5,
+  "passed": true,
+  "badge": {
+    "_id": "69d322a6fb5c087562e34c0d",
+    "name": "JS Expert",
+    "description": "Scored 90%+ in JavaScript",
+    "icon": "⚡",
+    "skill": "JavaScript",
+    "requiredScore": 90,
+    "tier": "Gold",
+    "__v": 0,
+    "createdAt": "2026-04-06T03:04:06.876Z",
+    "updatedAt": "2026-04-06T03:04:06.876Z"
+  },
+  "assessment": {
+    "user": "69d33994826b53fdee5bf448",
+    "skill": "JavaScript",
+    "score": 100,
+    "totalQuestions": 5,
+    "correctAnswers": 5,
+    "timeTaken": 120,
+    "passed": true,
+    "_id": "69d33994826b53fdee5bf452",
+    "createdAt": "2026-04-06T04:41:56.174Z",
+    "updatedAt": "2026-04-06T04:41:56.174Z",
+    "__v": 0
+  }
+}
+=== GET_MY_ASSESSMENTS ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "assessments": [
+    {
+      "_id": "69d33994826b53fdee5bf452",
+      "user": "69d33994826b53fdee5bf448",
+      "skill": "JavaScript",
+      "score": 100,
+      "totalQuestions": 5,
+      "correctAnswers": 5,
+      "timeTaken": 120,
+      "passed": true,
+      "createdAt": "2026-04-06T04:41:56.174Z",
+      "updatedAt": "2026-04-06T04:41:56.174Z",
+      "__v": 0
+    }
+  ]
+}
+=== GET_LEADERBOARD ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "users": [
+    {
+      "_id": "69d33940826b53fdee5bf419",
+      "username": "testuser1775450432",
+      "avatar": "https://example.com/avatar.png",
+      "badges": [
+        {
+          "_id": "69d322a6fb5c087562e34c0d",
+          "name": "JS Expert",
+          "icon": "⚡",
+          "tier": "Gold"
+        }
+      ],
+      "totalScore": 100,
+      "assessmentsTaken": 1
+    },
+    {
+      "_id": "69d3395d826b53fdee5bf426",
+      "username": "testuser1775450461",
+      "avatar": "https://example.com/avatar.png",
+      "badges": [
+        {
+          "_id": "69d322a6fb5c087562e34c0d",
+          "name": "JS Expert",
+          "icon": "⚡",
+          "tier": "Gold"
+        }
+      ],
+      "totalScore": 100,
+      "assessmentsTaken": 1
+    },
+    {
+      "_id": "69d33975826b53fdee5bf437",
+      "username": "testuser1775450485",
+      "avatar": "https://example.com/avatar.png",
+      "badges": [
+        {
+          "_id": "69d322a6fb5c087562e34c0d",
+          "name": "JS Expert",
+          "icon": "⚡",
+          "tier": "Gold"
+        }
+      ],
+      "totalScore": 100,
+      "assessmentsTaken": 1
+    },
+    {
+      "_id": "69d33994826b53fdee5bf448",
+      "username": "testuser1775450515",
+      "avatar": "https://example.com/avatar.png",
+      "badges": [
+        {
+          "_id": "69d322a6fb5c087562e34c0d",
+          "name": "JS Expert",
+          "icon": "⚡",
+          "tier": "Gold"
+        }
+      ],
+      "totalScore": 100,
+      "assessmentsTaken": 1
+    },
+    {
+      "_id": "69d328f7c142df99d5c36814",
+      "username": "testuser9",
+      "avatar": "",
+      "badges": [],
+      "totalScore": 0,
+      "assessmentsTaken": 0
+    },
+    {
+      "_id": "69d32986c142df99d5c36815",
+      "username": "chirag",
+      "avatar": "",
+      "badges": [],
+      "totalScore": 0,
+      "assessmentsTaken": 0
+    }
+  ]
+}
+=== GET_PUBLIC_PROFILE ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "user": {
+    "_id": "69d33994826b53fdee5bf448",
+    "username": "testuser1775450515",
+    "bio": "Automated test user",
+    "avatar": "https://example.com/avatar.png",
+    "badges": [
+      {
+        "_id": "69d322a6fb5c087562e34c0d",
+        "name": "JS Expert",
+        "description": "Scored 90%+ in JavaScript",
+        "icon": "⚡",
+        "skill": "JavaScript",
+        "requiredScore": 90,
+        "tier": "Gold",
+        "__v": 0,
+        "createdAt": "2026-04-06T03:04:06.876Z",
+        "updatedAt": "2026-04-06T03:04:06.876Z"
+      }
+    ],
+    "totalScore": 100,
+    "assessmentsTaken": 1,
+    "isPublic": true,
+    "skills": [
+      {
+        "name": "JavaScript",
+        "level": 80,
+        "_id": "69d33994826b53fdee5bf449"
+      }
+    ],
+    "createdAt": "2026-04-06T04:41:56.001Z",
+    "updatedAt": "2026-04-06T04:41:56.179Z",
+    "__v": 0
+  },
+  "projects": [],
+  "assessments": [
+    {
+      "_id": "69d33994826b53fdee5bf452",
+      "user": "69d33994826b53fdee5bf448",
+      "skill": "JavaScript",
+      "score": 100,
+      "totalQuestions": 5,
+      "correctAnswers": 5,
+      "timeTaken": 120,
+      "passed": true,
+      "createdAt": "2026-04-06T04:41:56.174Z",
+      "updatedAt": "2026-04-06T04:41:56.174Z",
+      "__v": 0
+    }
+  ]
+}
+=== LOGOUT ===
+STATUS: 200
+BODY: {
+  "success": true,
+  "message": "Logged out successfully"
+}
+=== PROFILE_AFTER_LOGOUT ===
+STATUS: 401
+BODY: {
+  "success": false,
+  "message": "Token invalid or expired. Please login again."
+}

@@ -13,7 +13,17 @@ const assessmentRoutes = require('./routes/assessmentRoutes');
 const app = express();
 connectDB();
 
-app.use(cors({ origin: process.env.CLIENT_URL, credentials: true }));
+const allowedOrigins = [process.env.CLIENT_URL || 'http://localhost:3000', 'http://localhost:3001', 'http://127.0.0.1:3000'];
+app.use(cors({
+  origin: (origin, callback) => {
+    if (!origin || allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new Error('CORS policy blocked this origin: ' + origin));
+    }
+  },
+  credentials: true
+}));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
