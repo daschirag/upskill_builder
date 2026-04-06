@@ -1,0 +1,15 @@
+.navbar {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background: #282c34;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar a.active {
+  text-decoration: underline;
+}
